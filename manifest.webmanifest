@@ -1,0 +1,15 @@
+{
+  "name": "Yeni Odak — YKS Akıllı Çalışma Sistemi",
+  "short_name": "Yeni Odak",
+  "description": "Tanıma testi, akıllı plan motoru, deneme puan ve sıralama tahmini.",
+  "lang": "tr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f5fc",
+  "theme_color": "#5b4cf5",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
